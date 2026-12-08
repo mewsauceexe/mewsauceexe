@@ -1,16 +1,13 @@
-## Hi there 👋
+### mewsauceexe — nice to meet you 👋
 
-<!--
-**mewsauceexe/mewsauceexe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Crafting smooth cross-platform mobile apps with Flutter & React Native. Based in Malaysia.
 
-Here are some ideas to get you started:
+- 👯 Open to collaborating on open-source projects
+- 📝 I keep notes about mobile UI/UX
+- ⚡ Fun fact: I debug faster with music on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img width="99%" src="https://github-readme-activity-graph.vercel.app/graph?username=mewsauceexe&hide_border=true&theme=react" alt="Contribution graph" />
+
+<img width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mewsauceexe&layout=compact&langs_count=8&hide_border=true&theme=dark" alt="Top languages" />
+
+<img src="https://img.shields.io/badge/Flutter-58a6ff?style=for-the-badge&logoColor=white" alt="Flutter" /> <img src="https://img.shields.io/badge/Firebase-58a6ff?style=for-the-badge&logoColor=white" alt="Firebase" /> <img src="https://img.shields.io/badge/TypeScript-58a6ff?style=for-the-badge&logoColor=white" alt="TypeScript" />
